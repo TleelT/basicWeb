@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Form</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 0;
+}
+
+.container{
+width:100%;
+max-width:500px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+animation:fadeIn 1s ease;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+label{
+font-weight:bold;
+display:block;
+margin-top:15px;
+}
+
+input, textarea, select{
+width:100%;
+padding:12px;
+margin-top:5px;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:14px;
+transition:0.3s;
+}
+
+input:focus, textarea:focus, select:focus{
+outline:none;
+border-color:#4facfe;
+box-shadow:0 0 8px rgba(79,172,254,0.5);
+transform:scale(1.02);
+}
+
+.radio-group,
+.checkbox-group{
+margin-top:10px;
+line-height:30px;
+}
+
+button{
+margin-top:20px;
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+background:linear-gradient(135deg,#4facfe,#00c6ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>แบบฟอร์มสมัครสมาชิก</h1>
+
+<form>
+
+<label>ชื่อ-สกุล</label>
+<input type="text">
+
+<label>อายุ</label>
+<input type="number">
+
+<label>รหัสผ่าน</label>
+<input type="password">
+
+<label>อีเมล</label>
+<input type="email">
+
+<label>หมายเหตุ</label>
+<textarea rows="4"></textarea>
+
+<label>เพศ</label>
+<div class="radio-group">
+<input type="radio" name="gender"> ชาย<br>
+<input type="radio" name="gender"> หญิง<br>
+<input type="radio" name="gender"> LGBTQ+
+</div>
+
+<label>สาขา</label>
+<select>
+<option>DTI</option>
+<option>IT</option>
+<option>CS</option>
+<option>SE</option>
+</select>
+
+<label>อาหารที่ชอบ</label>
+<div class="checkbox-group">
+<input type="checkbox"> KFC<br>
+<input type="checkbox"> Pizza<br>
+<input type="checkbox"> MK<br>
+<input type="checkbox"> ไก่ย่าง
+</div>
+
+<button type="submit">ส่งข้อมูล</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
